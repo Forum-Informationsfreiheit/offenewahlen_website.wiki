@@ -1,3 +1,7 @@
+## Todo
+
+* move get involved section into repo
+
 ## Purpose
 
 **Target audience**
