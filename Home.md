@@ -6,10 +6,6 @@ This is the GitHub pages Wiki for the Offene Wahlen website.
 
 To find out about other related activities of Offene Wahlen AT, please visit our [website](http://offenewahlen.at/) and our [offenewahlen-at GitHub repo](https://github.com/OKFNat/offenewahlen-at).
 
-## Todo
-
-* move get involved section into repo
-
 ## Get involved
 
 * Übersicht zum Status Quo von Offenen Wahldaten in AT erstellen.
