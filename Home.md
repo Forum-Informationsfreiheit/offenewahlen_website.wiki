@@ -2,8 +2,6 @@ This is the GitHub pages Wiki for the Offene Wahlen website.
 
 ## Todo
 
-* define url structure of web-pages and link from the repos to the proper pages.
-
 ## Purpose
 
 **Target audience**
