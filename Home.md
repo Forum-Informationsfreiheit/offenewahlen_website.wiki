@@ -8,6 +8,8 @@ To find out about other related activities of Offene Wahlen AT, please visit our
 
 ## Todo
 
+* move get involved section into repo
+
 ## Purpose
 
 **Target audience**
@@ -39,13 +41,5 @@ Danke an alle, die mitgeholfen haben.
 - Robert Harm
 - Mathias Huter
 
-## Resources
-- [Offene Wahlen @ Open Knowledge Österreich]()
-- [BMI Wahlen](http://www.bmi.gv.at/cms/bmi_wahlen/)
-- [Open Elections Data](http://www.openelectiondata.net/en/)
-- [Open Elections](https://blog.openelections.net/): Projekt, das Metadaten und Daten zu US-Wahlergebnisssen crowdsourced und Tools dazu entwickelt.
-- [NDI](https://www.ndi.org/elections): hat einige Handbücher und Anleitungen zu verschiedenen Aspekten und Methoden von Bürger_innen Wahlbeobachtung gemacht.
-- [Sunlight Foundation: Open Data Policy Guidelines](http://sunlightfoundation.com/opendataguidelines/)
-- [NZZ: Die Qual der Wahl](https://soundcloud.com/nzz-at/clubabend-die-wahl-der-qual)
 
 
