@@ -5,10 +5,11 @@
 * add API link to menu
 * update API link in Mitmachen
 * update API link on homepage
-
 ## API v0.3
 
 ## API v0.4
+
+* add number of dataset offered via the api
 
 ## API v0.5
 
