@@ -6,7 +6,12 @@ Interessierte sowie Expert_innen die sich in das Thema einlesen wollen.
 - politische Parteien, die sich über Open Data informieren wollen
 - Wissenschaftler_innen
 
-# Contributors
+## Todo
+
+* Erfolgs-Indikatoren anführen. Zahl der Open Datasets in der API. Zahl der KandidatInnen, Zahl der Wahlen, Zahl der Parteien, etc.
+
+## Contributors
+
 Danke an alle, die mitgeholfen haben.
 - Flooh Perlot
 - Peter Grassberger
