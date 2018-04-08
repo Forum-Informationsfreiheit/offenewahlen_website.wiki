@@ -1,5 +1,11 @@
 This is the GitHub pages Wiki for the Offene Wahlen website.
 
+[Milestones](https://github.com/OKFNat/offenewahlen-website/milestones) and [Projects](https://github.com/OKFNat/offenewahlen-website/projects).
+
+![Offene Wahlen](https://github.com/OKFNat/offenewahlen-at/blob/master/images/logos/ow-at.png)
+
+To find out about other related activities of Offene Wahlen AT, please visit our [website](http://offenewahlen.at/) and our [offenewahlen-at GitHub repo](https://github.com/OKFNat/offenewahlen-at).
+
 ## Todo
 
 ## Purpose
