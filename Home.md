@@ -10,17 +10,6 @@ To find out about other related activities of Offene Wahlen AT, please visit our
 
 * move get involved section into repo
 
-## Purpose
-
-**Target audience**
-
-Interessierte sowie Expert_innen die sich in das Thema einlesen wollen.
-- zivile Organisationen die sich mit dem Thema Wahlen beschäftigen
-- Wahlbehörden, die eine klare und konkrete Definition von Open Data brauchen
-- Leute in den Medien und andere Interessierte, die sich in das Thema einlesen wollen
-- politische Parteien, die sich über Open Data informieren wollen
-- Wissenschaftler_innen
-
 ## Get involved
 
 * Übersicht zum Status Quo von Offenen Wahldaten in AT erstellen.
