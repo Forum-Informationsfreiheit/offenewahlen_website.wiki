@@ -5,3 +5,12 @@
 * add API link to menu
 * update API link in Mitmachen
 * update API link on homepage
+
+## API v0.3
+
+## API v0.4
+
+## API v0.5
+
+## API v0.6
+
