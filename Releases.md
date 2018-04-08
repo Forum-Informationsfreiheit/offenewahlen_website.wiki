@@ -11,6 +11,7 @@
 
 ## API v0.4
 
+* add release in own section to the homepage
 * add number of dataset offered via the api
 
 ## API v0.5
