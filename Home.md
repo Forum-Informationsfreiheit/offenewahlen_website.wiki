@@ -1,3 +1,5 @@
+This is the GitHub pages Wiki for the Offene Wahlen website.
+
 ## Todo
 
 * Erfolgs-Indikatoren anführen. Zahl der Open Datasets in der API. Zahl der KandidatInnen, Zahl der Wahlen, Zahl der Parteien, etc.
